@@ -48,7 +48,7 @@ export default function About() {
           </p>
           <h2 id="sparky-steps">Sparky Steps</h2>
           <p>
-            I started <a href="https://sparkysteps.com/">Sparky Steps</a> in 2016. Running a local service business taught me
+            I started <a href="https://sparkysteps.com/">Sparky Steps</a> in 2016 (<Link href="/sparky-steps/">here&apos;s the story</Link>). Running a local service business taught me
             more about marketing than any classroom did, and I have two degrees in this stuff.
           </p>
           <h2 id="mapdrop">MapDrop Digital</h2>
@@ -64,7 +64,12 @@ export default function About() {
           </p>
           <h2>Training</h2>
           <p>BA in Social Entrepreneurship from Roosevelt University, and an MBA in Marketing from Columbia Southern University.</p>
-          <p><Link href="/contact/">Send me a message ▶</Link></p>
+          <h2>Work with me</h2>
+          <p>
+            Thinking about hiring me for a website, SEO or AI automation? Start at{" "}
+            <Link href="/mapdrop-digital/">my MapDrop Digital page</Link> for my skills, resume and past work. Want to grab
+            coffee, pitch an idea or join a project? <Link href="/contact/">Party up ▶</Link>
+          </p>
         </div>
       </div>
     </article>

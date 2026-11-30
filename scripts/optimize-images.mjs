@@ -16,11 +16,19 @@ const slug = (name) =>
     .replace(/(^-|-$)/g, "");
 
 await mkdir(OUT, { recursive: true });
-const files = (await readdir(SRC)).filter((f) => /\.(jpe?g|png|gif)$/i.test(f));
+// Includes one level of subfolders (e.g. assets/original-images/dogs/ -> public/img/dogs/)
+const files = [];
+for (const entry of await readdir(SRC, { withFileTypes: true })) {
+  if (entry.isDirectory()) {
+    for (const f of await readdir(path.join(SRC, entry.name))) if (/\.(jpe?g|png|gif|heic|webp)$/i.test(f)) files.push(path.join(entry.name, f));
+  } else if (/\.(jpe?g|png|gif)$/i.test(entry.name)) files.push(entry.name);
+}
 
 for (const file of files) {
   const input = path.join(SRC, file);
-  const output = path.join(OUT, `${slug(file)}.webp`);
+  const dir = path.dirname(file) === "." ? OUT : path.join(OUT, path.dirname(file));
+  await mkdir(dir, { recursive: true });
+  const output = path.join(dir, `${slug(path.basename(file))}.webp`);
   const animated = /\.gif$/i.test(file);
   await sharp(input, { animated })
     .resize({ width: MAX_WIDTH, withoutEnlargement: true })

@@ -1,0 +1,9 @@
+[
+  { "name": "Sparky Steps", "href": "/sparky-steps/", "sub": "Pet care since 2016", "body": "#E0643F", "trim": "#9A3A22", "aw1": "#FFB347", "aw2": "#FFF6E6", "neon": "#FFD25A" },
+  { "name": "MapDrop HQ", "href": "/mapdrop-digital/", "sub": "Hire me: SEO + websites", "body": "#3E5BB8", "trim": "#22336E", "aw1": "#F28C38", "aw2": "#FFF6E6", "neon": "#FFB15A" },
+  { "name": "The Gallery", "href": "/gallery/", "sub": "Art by MJ", "body": "#F2DDA4", "trim": "#A88E54", "aw1": "#2FB59A", "aw2": "#FFF6E6", "neon": "#5FF2D0" },
+  { "name": "The Library", "href": "/journal/", "sub": "Journal + interviews", "body": "#8A5A3C", "trim": "#4E3222", "aw1": "#A65BD6", "aw2": "#FFF6E6", "neon": "#D9A6FF" },
+  { "name": "Cypher Stage", "href": "/philosophical-cypher/", "sub": "Hip-hop x philosophy", "body": "#2C2A44", "trim": "#14131F", "aw1": "#FF5C8A", "aw2": "#2C2A44", "neon": "#FF7AB0" },
+  { "name": "Cue The Humans", "href": "/cue-the-humans/", "sub": "Essays + book club", "body": "#5E7D63", "trim": "#34493A", "aw1": "#E9D8A6", "aw2": "#FFF6E6", "neon": "#FFE9A8" },
+  { "name": "New Acropolis", "href": "/new-acropolis/", "sub": "My philosophy school", "body": "#E8E4D8", "trim": "#8C8676", "aw1": "#2F5FD0", "aw2": "#FFF6E6", "neon": "#9FD3FF" }
+]

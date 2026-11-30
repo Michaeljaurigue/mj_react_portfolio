@@ -7,8 +7,8 @@ import { MJ, MJ_PALETTE, MJ_STEP, SHIBA, SHIBA_PALETTE, SHIBA_STEP } from "@/lib
 
 // Walk range in scene grid units (the scene is 1440 wide).
 const START = 70;
-const END = 1250;
-const SPEED = 0.42; // fraction of the street per second
+const END = 1960;
+const SPEED = 0.3; // fraction of the street per second
 const NEAR = 120; // how close MJ must be to a door to open it
 
 const HELLO = "Hey, I'm MJ! Walk with me and pick a door.";

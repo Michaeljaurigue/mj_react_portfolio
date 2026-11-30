@@ -17,9 +17,9 @@ export default function StreetScene() {
   return (
     <>
       <Layer src="/scene/sky.svg" className="layer--full" />
-      <Layer src="/scene/clouds.svg" className="drift" style={{ left: 0, top: 0, width: u(1640), height: u(900) }} />
-      <Layer src="/scene/far.svg" className="parallax-far" style={{ left: u(-120), top: 0, width: u(1680), height: u(900) }} />
-      <Layer src="/scene/mid.svg" className="parallax-mid" style={{ left: u(-90), top: 0, width: u(1720), height: u(900) }} />
+      <Layer src="/scene/clouds.svg" className="drift" style={{ left: 0, top: 0, width: u(2440), height: u(900) }} />
+      <Layer src="/scene/far.svg" className="parallax-far" style={{ left: u(-120), top: 0, width: u(2380), height: u(900) }} />
+      <Layer src="/scene/mid.svg" className="parallax-mid" style={{ left: u(-90), top: 0, width: u(2540), height: u(900) }} />
       <Layer src="/scene/track.svg" className="layer--full" />
       <Layer src="/scene/train.svg" className="train" style={{ left: 0, top: u(288), width: u(700), height: u(64) }} />
       <Layer src="/scene/street.svg" className="layer--full" />
@@ -35,7 +35,7 @@ export default function StreetScene() {
         ))}
       </ul>
       <Pixel map={PIN} palette={PIN_PALETTE} className="scene__pin" style={{ left: u(420), top: u(358), width: u(48) }} />
-      <Link href="/contact/" className="mailbox" style={{ left: u(1300), top: u(630), width: u(56), height: u(70) }} aria-label="Mailbox: contact MJ">
+      <Link href="/contact/" className="mailbox" style={{ left: u(2020), top: u(630), width: u(56), height: u(70) }} aria-label="Mailbox: contact MJ">
         <span>MAIL</span>
       </Link>
     </>

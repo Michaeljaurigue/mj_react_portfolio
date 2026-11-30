@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { CERTS, DESIGNS, PROJECTS } from "@/lib/site";
+import Link from "next/link";
+import { CERTS, DESIGNS, PROJECTS, PROJECT_PAGES } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Work: Websites, SEO and Design",
+  title: "Projects: Businesses, Websites, SEO and Design",
   description:
     "Websites, local SEO, graphic design and marketing work by Michael Jaurigue: MapDrop Digital, Sparky Steps, New Acropolis Chicago and more.",
   alternates: { canonical: "/work/" },
@@ -12,8 +13,19 @@ export default function Work() {
   return (
     <div className="page">
       <p className="page__kicker">Continue · saved games</p>
-      <h1 className="page__title">Work</h1>
-      <p className="page__lead">Websites I&apos;ve built and run, marketing training, and design work.</p>
+      <h1 className="page__title">Projects</h1>
+      <p className="page__lead">Everything I&apos;m building: the businesses, the passion projects, the websites and the design work.</p>
+
+      <h2 className="section-title" id="projects">The storefronts</h2>
+      <ul className="grid">
+        {PROJECT_PAGES.map((p) => (
+          <li key={p.href} className="pbox">
+            <h3 className="mini-title">{p.name}</h3>
+            <p>{p.text}</p>
+            <Link href={p.href}>Enter ▶</Link>
+          </li>
+        ))}
+      </ul>
 
       <h2 className="section-title" id="web">Websites</h2>
       <ul className="grid">

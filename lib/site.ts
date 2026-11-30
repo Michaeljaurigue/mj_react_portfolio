@@ -8,7 +8,7 @@ export const SITE = {
   description:
     "Michael Jaurigue (MJ) is a Chicago founder: Sparky Steps pet care, MapDrop Digital local SEO and websites, art, and writing on applied wisdom.",
   tagline: "Chicago founder building in public",
-  ogImage: "/img/img-michael-2.webp",
+  ogImage: "/og/default.png",
 };
 
 export const SOCIALS = [
@@ -20,44 +20,41 @@ export const SOCIALS = [
 
 export const NAV = [
   { label: "About", href: "/about/" },
-  { label: "Work", href: "/work/" },
-  { label: "Arcade", href: "/arcade/" },
-  { label: "Gallery", href: "/gallery/" },
+  { label: "Hire me", href: "/mapdrop-digital/" },
+  { label: "Projects", href: "/work/" },
   { label: "Journal", href: "/journal/" },
+  { label: "Arcade", href: "/arcade/" },
   { label: "Contact", href: "/contact/" },
 ];
 
-/** The storefronts on the homepage street. Each one is a door to a section. */
-export const STORES = [
-  {
-    name: "Sparky Steps", href: "/about/#sparky-steps", sub: "Pet care since 2016",
-    body: "#E0643F", trim: "#9A3A22", aw1: "#FFB347", aw2: "#FFF6E6", neon: "#FFD25A",
-  },
-  {
-    name: "MapDrop HQ", href: "/work/#mapdrop", sub: "Local SEO + websites",
-    body: "#3E5BB8", trim: "#22336E", aw1: "#F28C38", aw2: "#FFF6E6", neon: "#FFB15A",
-  },
-  {
-    name: "The Gallery", href: "/gallery/", sub: "Art by MJ",
-    body: "#F2DDA4", trim: "#A88E54", aw1: "#2FB59A", aw2: "#FFF6E6", neon: "#5FF2D0",
-  },
-  {
-    name: "The Library", href: "/journal/", sub: "Journal + interviews",
-    body: "#8A5A3C", trim: "#4E3222", aw1: "#A65BD6", aw2: "#FFF6E6", neon: "#D9A6FF",
-  },
-  {
-    name: "Cypher Stage", href: "/work/#cypher", sub: "Hip-hop x philosophy",
-    body: "#2C2A44", trim: "#14131F", aw1: "#FF5C8A", aw2: "#2C2A44", neon: "#FF7AB0",
-  },
-] as const;
+/** Project pages (the storefronts), used on the Projects page and in the footer. */
+export const PROJECT_PAGES = [
+  { name: "MapDrop Digital", href: "/mapdrop-digital/", text: "My local SEO and website studio. Hire me here." },
+  { name: "Sparky Steps", href: "/sparky-steps/", text: "The Chicago pet care company I founded in 2016." },
+  { name: "The Philosophical Cypher", href: "/philosophical-cypher/", text: "Hip-hop meets philosophy, across every element." },
+  { name: "Cue The Humans", href: "/cue-the-humans/", text: "A shared notebook on what it means to be human." },
+  { name: "New Acropolis Chicago", href: "/new-acropolis/", text: "My philosophy school, every week for five-plus years." },
+  { name: "The Gallery", href: "/gallery/", text: "Paintings and artwork by MJ." },
+];
+
+import storesJson from "./stores.json";
+
+/** The storefronts on the homepage street (shared with scripts/build-scene.mjs). Each one is a door to a page. */
+export const STORES = storesJson as {
+  name: string; href: string; sub: string; body: string; trim: string; aw1: string; aw2: string; neon: string;
+}[];
+
+/** Buy Me a Coffee page. Paste your link here once your account exists; the tip button appears automatically. */
+export const COFFEE_URL = "";
 
 export const MENU = [
   { label: "New Game", hint: "About MJ", href: "/about/" },
-  { label: "Continue", hint: "Projects + work", href: "/work/" },
+  { label: "Hire Me", hint: "MapDrop Digital", href: "/mapdrop-digital/" },
+  { label: "Continue", hint: "All projects", href: "/work/" },
   { label: "Arcade", hint: "Play Sparky Walk", href: "/arcade/" },
   { label: "Gallery", hint: "Artwork", href: "/gallery/" },
   { label: "Journal", hint: "Writing + interviews", href: "/journal/" },
-  { label: "Mailbox", hint: "Contact", href: "/contact/" },
+  { label: "Party Up", hint: "Coffee, ideas, contact", href: "/contact/" },
 ];
 
 export const PROJECTS = [

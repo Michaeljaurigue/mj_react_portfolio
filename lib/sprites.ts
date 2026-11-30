@@ -100,3 +100,101 @@ export function toRuns(map: SpriteMap) {
   });
   return runs;
 }
+
+// ---------- Project page characters ----------
+/** MJ the b-boy, holding a handstand freeze (upside down). */
+export const BBOY: SpriteMap = [
+  "....kk..kk....",
+  "....pp..pp....",
+  "....pp..pp....",
+  ".....pppp.....",
+  ".....rrrr.....",
+  "....rrrrrr....",
+  "...srrrrrrs...",
+  "..ss.rrrr.ss..",
+  "..s..ssss..s..",
+  "..s.sggggs.s..",
+  ".ss..ssss..ss.",
+  ".....kkkk.....",
+];
+export const BBOY_PALETTE: Palette = { k: "#1A1A1A", p: "#2F2F3A", r: "#E4002B", s: "#D29A68", g: "#EAF3FF" };
+
+export const BOOMBOX: SpriteMap = [
+  "...kkkkkk...",
+  "...k....k...",
+  "mmmmmmmmmmmm",
+  "mkkkmyymkkkm",
+  "mkokmmmmkokm",
+  "mkkkmmmmkkkm",
+  "mmmmmmmmmmmm",
+];
+export const BOOMBOX_PALETTE: Palette = { k: "#1A1A1A", m: "#C9CED8", o: "#5FF2D0", y: "#FFD25A" };
+
+/** MJ as a very serious philosopher: laurel, toga, book. */
+export const PHILOSOPHER: SpriteMap = [
+  "...lkkkkl...",
+  "..kkkkkkkk..",
+  "..kssssssk..",
+  "..sggsggs...",
+  "..ssssssss..",
+  "...ssbbss...",
+  "....ssss....",
+  "..wwwwwwpp..",
+  ".wwwwwwppww.",
+  ".wwwwwppwww.",
+  ".swwwppwwws.",
+  "..wwppwwwoos",
+  "..wpwwwwwoo.",
+  "..wwwwwwww..",
+  "..wwwwwwww..",
+  "...ss..ss...",
+  "..kkk..kkk..",
+];
+export const PHILOSOPHER_PALETTE: Palette = {
+  l: "#4FAF5A", k: "#1A1A1A", s: "#D29A68", g: "#EAF3FF", b: "#6B4226", w: "#FFF6E6", p: "#7A3A8C", o: "#E0643F",
+};
+
+export const TEMPLE: SpriteMap = [
+  "......mmmm......",
+  "....mmmmmmmm....",
+  "..mmmmmmmmmmmm..",
+  "mmmmmmmmmmmmmmmm",
+  "dddddddddddddddd",
+  ".m.m..m..m..m.m.",
+  ".m.m..m..m..m.m.",
+  ".m.m..m..m..m.m.",
+  ".m.m..m..m..m.m.",
+  ".m.m..m..m..m.m.",
+  "dddddddddddddddd",
+  "mmmmmmmmmmmmmmmm",
+];
+export const TEMPLE_PALETTE: Palette = { m: "#F4F1E8", d: "#B9B3A3" };
+
+/** Dog breeds for the Hall of Good Dogs placeholders (same shape, different coats). */
+export const DOG_COATS: { name: string; palette: Palette }[] = [
+  { name: "Shiba", palette: { o: "#F29A45", c: "#FFF6E6", k: "#1A1A1A", r: "#E4002B" } },
+  { name: "Black Lab", palette: { o: "#2B2B33", c: "#4A4A55", k: "#0B0B10", r: "#41B6E6" } },
+  { name: "Golden", palette: { o: "#E8B45A", c: "#F7DFA6", k: "#1A1A1A", r: "#2FB59A" } },
+  { name: "Husky", palette: { o: "#7D8696", c: "#FFFFFF", k: "#1A1A1A", r: "#FF7AB0" } },
+  { name: "Chocolate Lab", palette: { o: "#7A4A2C", c: "#9A6A4A", k: "#1A1A1A", r: "#FFD25A" } },
+  { name: "Frenchie", palette: { o: "#D8C3A5", c: "#F3E8D8", k: "#1A1A1A", r: "#A65BD6" } },
+];
+
+// ---------- 8x8 badges (original icons, not brand logos) ----------
+const BADGE = (rows: string[]) => rows as SpriteMap;
+export const ICONS: Record<string, SpriteMap> = {
+  seo: BADGE(["..xxx...", ".x...x..", "x.....x.", "x.....x.", ".x...x..", "..xxxx..", "......xx", ".......x"]),
+  web: BADGE(["..x..x..", ".x....x.", "x..xx..x", "x.x..x.x", "x.x..x.x", "x..xx..x", ".x....x.", "..x..x.."]),
+  design: BADGE([".....xx.", "....xxxx", "...xxxx.", "..xxxx..", ".xxxx...", "xxxx....", "xx......", "x......."]),
+  data: BADGE([".......x", "......xx", "..x...xx", "..x..xxx", "..xx.xxx", "x.xx.xxx", "xxxxxxxx", "xxxxxxxx"]),
+  ai: BADGE(["...xx...", ".xxxxxx.", "x......x", "x.x..x.x", "x......x", "x.xxxx.x", ".xxxxxx.", "..x..x.."]),
+  social: BADGE(["xxxxxxx.", "x.....x.", "x.x.x.x.", "x.....x.", "xxxxxxx.", ".xx.....", ".x......", "........"]),
+  business: BADGE(["..xxxx..", "..x..x..", "xxxxxxxx", "x......x", "xxxxxxxx", "x......x", "x......x", "xxxxxxxx"]),
+  medal: BADGE(["x......x", ".x....x.", "..x..x..", "...xx...", "..xxxx..", ".xxyyxx.", ".xxyyxx.", "..xxxx.."]),
+  shield: BADGE(["xxxxxxxx", "x......x", "x..yy..x", "x.yyyy.x", "x..yy..x", ".x....x.", "..x..x..", "...xx..."]),
+  heart: BADGE([".xx..xx.", "xxxxxxxx", "xxxyyxxx", "xyyyyyyx", "xxxyyxxx", ".xxxxxx.", "..xxxx..", "...xx..."]),
+  paw: BADGE([".x....x.", "xx.xx.xx", "...xx...", "........", "..xxxx..", ".xxxxxx.", ".xxxxxx.", "..x..x.."]),
+  star: BADGE(["...xx...", "...xx...", "xxxxxxxx", ".xxxxxx.", "..xxxx..", ".xxxxxx.", ".xx..xx.", "x......x"]),
+  coffee: BADGE(["..x.x...", ".x.x....", "........", "xxxxxx..", "x....xxx", "x....x.x", "x....xxx", ".xxxx..."]),
+  scissors: BADGE(["xx....xx", "xx...xx.", "..x.xx..", "...xx...", "...xx...", "..x..x..", "xx....xx", "xx....xx"]),
+};
