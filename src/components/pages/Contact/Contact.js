@@ -1,32 +1,29 @@
-import React, { useRef, useState } from "react";
-import emailjs from "@emailjs/browser";
+import React, { useState } from "react";
 import "./Contact.css";
 
+// Submissions go to Netlify Forms (spam-filtered by Akismet, plus a honeypot).
+// Email notifications are set in Netlify: Forms > Submission notifications.
 const Contact = () => {
-  const form = useRef();
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error
 
-  const sendEmail = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    const formEl = e.target;
     setStatus("sending");
 
-    emailjs
-      .sendForm(
-        "service_nw1swus",
-        "template_uc3g4zc",
-        form.current,
-        "eOAE3Sm7wN_Zd8yAQ"
-      )
-      .then(
-        () => {
-          setStatus("sent");
-          form.current.reset();
-        },
-        (error) => {
-          console.log(error.text);
-          setStatus("error");
-        }
-      );
+    try {
+      const res = await fetch("/__forms.html", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(formEl)).toString(),
+      });
+      if (!res.ok) throw new Error(`Status ${res.status}`);
+      setStatus("sent");
+      formEl.reset();
+    } catch (err) {
+      console.log(err);
+      setStatus("error");
+    }
   };
 
   return (
@@ -35,13 +32,46 @@ const Contact = () => {
       <div className="contact">
         <div className="contact-container">
           <h1 className="contact_header">Contact Me</h1>
-          <form className="form" ref={form} onSubmit={sendEmail}>
-            <label>Name</label>
-            <input required maxLength="50" type="text" name="from_name" />
-            <label>Email</label>
-            <input required maxLength="100" type="email" name="user_email" />
-            <label>Message</label>
-            <textarea required name="message" />
+          <form className="form" name="contact" method="POST" onSubmit={handleSubmit}>
+            <input type="hidden" name="form-name" value="contact" />
+            <input
+              type="hidden"
+              name="subject"
+              value="New message from michaeljaurigue.com"
+            />
+            {/* Honeypot: hidden from people, bots fill it in and get rejected */}
+            <p className="contact__hp" aria-hidden="true">
+              <label>
+                Leave this empty:{" "}
+                <input name="bot-field" tabIndex="-1" autoComplete="off" />
+              </label>
+            </p>
+            <label htmlFor="contact-name">Name</label>
+            <input
+              id="contact-name"
+              required
+              maxLength="80"
+              type="text"
+              name="name"
+              autoComplete="name"
+            />
+            <label htmlFor="contact-email">Email</label>
+            <input
+              id="contact-email"
+              required
+              maxLength="120"
+              type="email"
+              name="email"
+              autoComplete="email"
+            />
+            <label htmlFor="contact-message">Message</label>
+            <textarea
+              id="contact-message"
+              required
+              minLength="10"
+              maxLength="5000"
+              name="message"
+            />
             <input
               className="contact__button"
               type="submit"
