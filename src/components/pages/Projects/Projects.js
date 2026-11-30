@@ -35,8 +35,8 @@ function Cards() {
               path="https://cuethehumans.com/"
             />
             <CardItem
-              text="Hip-hop meets philosophy. A home for the Philosophical Cypher group and article series. Click to see the live site!"
-              label="Philosophical Cypher"
+              text="WordPress : Hip-hop meets philosophy. Articles and community covering every element of hip-hop. Click to see the live site!"
+              label="The Philosophical Cypher"
               path="https://philosophicalcypher.com/"
             />
           </ul>
