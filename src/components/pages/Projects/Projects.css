@@ -119,3 +119,17 @@ h1 {
     margin-bottom: 2rem;
   }
 }
+
+/* Text tile for projects that don't have a screenshot yet */
+.cards__item__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #084c61, #db504a);
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}

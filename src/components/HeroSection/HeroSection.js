@@ -36,6 +36,7 @@ function HeroSection() {
           <p>
             From <span className="hero__subtile">Pets to Pixels."</span>
           </p>
+          <p>Chicago founder building in public.</p>
           <div className="hero-btns">
             <Button
               className="btns"
