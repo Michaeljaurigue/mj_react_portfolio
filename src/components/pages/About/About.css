@@ -76,3 +76,7 @@
     font-size: 24px;
   }
 }
+.about__container-text a {
+  color: #db504a;
+  text-decoration: underline;
+}

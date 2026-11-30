@@ -7,25 +7,54 @@ export default function About() {
   return (
     <div className="about-container">
       <div className="about__container-text">
-        <br /><br /><br />
-        <h1>MJ</h1>
+        <br />
+        <br />
+        <br />
+        <h1>Hey, I'm MJ</h1>
       </div>
       <div className="about__container-text">
         <p>
-          I’m a Pet Sitter, Artist, Brand Manager, Digital Marketer, Web Developer, and Graphic Designer with a passion for blending creativity and technology to create meaningful experiences. Whether it’s caring for pets, building intuitive websites, designing impactful visuals, or crafting marketing strategies, my goal is to help individuals and businesses succeed.
+          I'm a Chicago founder who has spent the last ten years building{" "}
+          <a
+            href="https://sparkysteps.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Sparky Steps
+          </a>
+          , a dog walking and pet sitting company, one walk at a time.
         </p>
       </div>
       <div className="about__container-text">
         <p>
-          As the founder of Sparky Steps, I’ve developed a thriving pet care brand while honing my ability to connect with audiences through creative solutions. My work is rooted in a love for art, innovation, and social impact, and I believe collaboration is key to creating purposeful results.
+          Running a local service business taught me more about marketing than
+          any classroom did (and I have two degrees in this stuff). So I started{" "}
+          <a
+            href="https://mapdropdigital.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            MapDrop Digital
+          </a>
+          : local SEO and websites for small businesses and nonprofits, built by
+          someone who has actually had to fill a schedule.
         </p>
       </div>
       <div className="about__container-text">
         <p>
-          Let’s connect, bring your ideas to life, and make a difference—together. 🌟🌎
+          Outside of work, I make art and{" "}
+          <a
+            href="https://medium.com/@jaurigue.michael"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            write on Medium
+          </a>{" "}
+          about philosophy and how real people use big ideas to build
+          businesses and live well. I'm building all of it in public, so come
+          say hi. 🌟🌎
         </p>
       </div>
-
     </div>
   );
 }

@@ -2,12 +2,39 @@ import React from "react";
 import "./Footer.css";
 import { Link } from "react-router-dom";
 
+const SOCIALS = [
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/michaeljaurigue/",
+    icon: "fab fa-instagram",
+    className: "instagram",
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/mjaurigue",
+    icon: "fab fa-facebook-f",
+    className: "facebook",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/mjaurigue/",
+    icon: "fab fa-linkedin",
+    className: "linkedin",
+  },
+  {
+    label: "Medium",
+    href: "https://medium.com/@jaurigue.michael",
+    icon: "fab fa-medium",
+    className: "medium",
+  },
+];
+
 function Footer() {
   return (
     <div className="footer-container">
-      <div class="footer_container_items">
-        <div class="social-media-wrap">
-          <div class="footer-logo">
+      <div className="footer_container_items">
+        <div className="social-media-wrap">
+          <div className="footer-logo">
             <Link to="/" className="social-logo">
               MJ
             </Link>
@@ -23,40 +50,22 @@ function Footer() {
               Contact
             </Link>
           </div>
-          <small class="website-rights">Michael Jaurigue © 2023</small>
-          <div class="social-icons">
-            <Link
-              class="social-icon-link facebook"
-              to="https://www.facebook.com/michael.jaurigue/"
-              target="_blank"
-              aria-label="Facebook"
-            >
-              <i class="fab fa-facebook-f" />
-            </Link>
-            <Link
-              class="social-icon-link instagram"
-              to="https://www.instagram.com/michaeljaurigue/"
-              target="_blank"
-              aria-label="Instagram"
-            >
-              <i class="fab fa-instagram" />
-            </Link>
-            <Link
-              class="social-icon-link twitter"
-              to="https://twitter.com/thatdudemj/"
-              target="_blank"
-              aria-label="Twitter"
-            >
-              <i class="fab fa-twitter" />
-            </Link>
-            <Link
-              class="social-icon-link twitter"
-              to="https://www.linkedin.com/in/mjaurigue/"
-              target="_blank"
-              aria-label="LinkedIn"
-            >
-              <i class="fab fa-linkedin" />
-            </Link>
+          <small className="website-rights">
+            Michael Jaurigue © {new Date().getFullYear()}
+          </small>
+          <div className="social-icons">
+            {SOCIALS.map((s) => (
+              <a
+                key={s.label}
+                className={`social-icon-link ${s.className}`}
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={s.label}
+              >
+                <i className={s.icon} />
+              </a>
+            ))}
           </div>
         </div>
       </div>
