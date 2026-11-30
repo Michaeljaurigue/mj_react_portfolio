@@ -3,6 +3,7 @@ title: "Welcome to the Journal: Applied Wisdom From a Chicago Founder"
 description: "Why I'm writing in public about philosophy, pet care, local marketing and hip-hop, and what you'll find in the Ideas and Playbook sections."
 date: 2026-12-01
 category: ideas
+draft: true
 tags: [applied wisdom, building in public, chicago]
 featuredImage: /og/journal.png
 featuredAlt: "Pixel art of a Chicago street at golden hour with an L train passing over colorful storefronts"
