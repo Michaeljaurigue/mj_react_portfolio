@@ -39,7 +39,9 @@ For me, loving wisdom means trying to be wise, and being wise means being virtuo
 - knowledge
 - gratitude for everyone who comes to the cypher
 
-I love KRS-One's idea of knowledge as the fifth element. If you want to read more about it, the Hip Hop Education Archive has a page on [knowledge as an element of hip hop](https://thehiphoparchive.org/elements/knowledge).
+Hip hop already has a name for this. Knowledge is often called the fifth element, and the Hip Hop Education Archive credits Afrika Bambaataa and the Universal Zulu Nation with codifying it. The archive puts it this way: ["Without knowledge, the other four elements are craft without purpose."](https://thehiphoparchive.org/elements/knowledge)
+
+I also love KRS-One, whose name stands for "Knowledge Reigns Supreme Over Nearly Everyone." According to the archive, he built his career on the idea that MCing carries an educational responsibility. That's the spirit I want in the circle.
 
 It also works the other way. This whole thing is a way to know your community, and to know the elements, but also to know yourself. That's a big part of philosophy in general. You learn the culture and you learn who you are inside it.
 
